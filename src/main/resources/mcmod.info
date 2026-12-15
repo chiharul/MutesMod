@@ -1,0 +1,11 @@
+[
+{
+  "modid": "mutesmod",
+  "name": "MutesMod",
+  "description": "Talk instead of type. Records your mic, transcribes it with a local Whisper server and puts the text in chat. /mutesmod opens the settings.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "authorList": [],
+  "dependencies": []
+}
+]
