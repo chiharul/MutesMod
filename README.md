@@ -58,6 +58,17 @@ Put the model in the same folder as `whisper-server.exe`, open PowerShell there 
 
 Keep that window open while you play. In Minecraft, join a world and type `/mutesmod`. The top corner should say "Server connected". Pick your microphone and try **Test mic**.
 
+### Start the server with the game (optional, Windows)
+
+Run the game once, close it, then put the full paths in `.minecraft\config\mutesmod.json`. Use `/` in the paths:
+
+```json
+"whisperExe": "C:/whisper/whisper-server.exe",
+"whisperModel": "C:/whisper/ggml-large-v3-turbo.bin"
+```
+
+The server now starts with Minecraft and closes when the game closes or crashes. If one is already running, it is left alone. Its output is in `.minecraft\logs\whisper-server.log`.
+
 ## Using it
 
 Hold **V**, talk, and let go. The dot above the hotbar turns red once the microphone is recording.

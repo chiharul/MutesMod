@@ -3,6 +3,7 @@ package com.mutesmod;
 import com.mutesmod.gui.Hud;
 import com.mutesmod.gui.SettingsScreen;
 import com.mutesmod.voice.Voice;
+import com.mutesmod.voice.WhisperServer;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.settings.KeyBinding;
 import net.minecraft.command.CommandBase;
@@ -42,6 +43,7 @@ public class MutesMod {
     public void preInit(FMLPreInitializationEvent event) {
         config = Config.load(new File(event.getModConfigurationDirectory(), ID + ".json"));
         voice = new Voice(config);
+        WhisperServer.start(config, new File(Minecraft.getMinecraft().mcDataDir, "logs/whisper-server.log"));
     }
 
     @Mod.EventHandler

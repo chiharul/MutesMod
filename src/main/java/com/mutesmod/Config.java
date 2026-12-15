@@ -18,6 +18,9 @@ public class Config {
     public volatile String language = "en";
     public volatile String vocabulary = "Creeper, Nether, redstone";
     public volatile String server = DEFAULT_SERVER;
+    // full paths, the server starts and stops with the game if both are set
+    public String whisperExe = "";
+    public String whisperModel = "";
 
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting()
             .excludeFieldsWithModifiers(java.lang.reflect.Modifier.TRANSIENT, java.lang.reflect.Modifier.STATIC).create();
